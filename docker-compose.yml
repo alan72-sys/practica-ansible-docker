@@ -1,0 +1,13 @@
+services:
+  node1:
+    build: .
+    container_name: node1
+    ports:
+      - "2222:22"
+      - "8081:80"  # ver la web del nodo 1
+  node2:
+    build: .
+    container_name: node2
+    ports:
+      - "2223:22"
+      - "8082:80"  # ver la web del nodo 2
